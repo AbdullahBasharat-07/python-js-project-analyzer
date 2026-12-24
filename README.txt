@@ -80,7 +80,7 @@ HOW IT MAPS TO COMPILER CONSTRUCTION
   src/show.cpp                demo tool: tokens / symbol table / dependencies as terminal tables
   vscode-extension/           thin JavaScript layer: starts analyzer.exe and shows the report in VS Code
 
-LIMITS (say these in the viva)
+LIMITS 
 ------------------------------
   * Both parsers are hand written and recognise patterns, so unusual syntax can be missed.
     JavaScript: TypeScript (.ts/.tsx) is not analysed; template/regex edge cases and eval-built code are not followed.
@@ -90,3 +90,15 @@ LIMITS (say these in the viva)
   * Impact numbers are ESTIMATES. "After clean-up" was verified (lines exact, scores within about 1 point);
     "Best case" assumes every weakness is fixed and is an upper limit. The analyzer cannot measure speed.
   * Scores are rule-based (see "How scoring works" in the report), not a universal quality measure.
+
+License
+------------------------------
+
+Copyright © 2026 Abdullah Basharat and Sheikh Abdullah Amir.
+
+This project is dual-licensed under:
+
+- [MIT License](./LICENSE)
+- [GNU General Public License v3.0](./LICENSE-GPL)
+
+Users may choose either license.
