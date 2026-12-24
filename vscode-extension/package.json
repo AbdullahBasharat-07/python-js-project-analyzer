@@ -1,0 +1,55 @@
+{
+  "name": "python-project-analyzer",
+  "displayName": "Python & JavaScript Project Analyzer",
+  "description": "Scans a whole Python and JavaScript project: dependency graph (also to files of other languages), dead code, scored strengths and weaknesses with reasons, and the impact of the suggested changes.",
+  "version": "1.1.0",
+  "publisher": "Abdullah-Basharat",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Visualization",
+    "Linters",
+    "Other"
+  ],
+  "activationEvents": [
+    "workspaceContains:**/*.py",
+    "workspaceContains:**/*.js",
+    "workspaceContains:**/*.mjs",
+    "workspaceContains:**/*.cjs",
+    "workspaceContains:**/*.jsx"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "pyAnalyzer.scan",
+        "title": "Project Analyzer: Scan Project"
+      },
+      {
+        "command": "pyAnalyzer.scanGithub",
+        "title": "Project Analyzer: Analyze a GitHub Repository"
+      }
+    ],
+    "configuration": {
+      "title": "Project Analyzer",
+      "properties": {
+        "pyAnalyzer.autoScan": {
+          "type": "boolean",
+          "default": true,
+          "description": "Scan the project automatically when a folder with Python or JavaScript files is opened."
+        },
+        "pyAnalyzer.analyzerPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the analyzer program. Leave empty to use the one that comes with the extension."
+        }
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbdullahBasharat-07/python-js-project-analyzer"
+  }
+}
