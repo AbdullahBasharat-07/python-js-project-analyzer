@@ -5,7 +5,10 @@
   "version": "1.1.0",
   "publisher": "Abdullah-Basharat",
   "license": "MIT",
-  "repository": {"type":"git","url":"https://github.com/AbdullahBasharat-07/python-js-project-analyzer"},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbdullahBasharat-07/python-js-project-analyzer"
+  },
   "engines": {
     "vscode": "^1.75.0"
   },
@@ -48,9 +51,5 @@
         }
       }
     }
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/AbdullahBasharat-07/python-js-project-analyzer"
   }
 }
